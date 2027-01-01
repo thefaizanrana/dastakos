@@ -1,2 +1,2 @@
 # dastakos
-16yo. Stealth Mode Active. Building the infrastructure.
+Autonomous AI Agent OS for Pakistani manufacturing & supply chains. Turning WhatsApp messages and spreadsheets into automated procurement.
